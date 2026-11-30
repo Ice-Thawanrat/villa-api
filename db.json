@@ -1,0 +1,123 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Thawanrat",
+      "username": "demo",
+      "password": "123456",
+      "role": "user",
+      "avatar": "https://api.dicebear.com/9.x/initials/svg?seed=demo",
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Admin",
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin",
+      "avatar": "https://api.dicebear.com/9.x/initials/svg?seed=admin",
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "name": "THAWANRAT",
+      "username": "thawanrat",
+      "password": "123456",
+      "role": "user",
+      "avatar": "https://api.dicebear.com/9.x/initials/svg?seed=thawanrat",
+      "createdAt": "2026-11-28T17:58:21.364Z",
+      "id": 3
+    }
+  ],
+  "villas": [
+    {
+      "id": 1,
+      "name": "The Teak B08",
+      "location": "Pasak",
+      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
+      "image": "/images/Pasak1.jpg",
+      "price": 30000,
+      "bedrooms": 4,
+      "guests": 8,
+      "rating": 4.9,
+      "pool": true,
+      "ownerNameId": 2,
+      "ownerName": "Admin",
+      "createdAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "name": "The Zenithy V22",
+      "location": "Pasak",
+      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 mailto:info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
+      "image": "/images/V22.jpg",
+      "price": 25000,
+      "bedrooms": 3,
+      "guests": 6,
+      "rating": 4.6,
+      "pool": true,
+      "ownerId": "2",
+      "ownerName": "Admin",
+      "createdAt": "2026-11-30T10:15:40.579Z",
+      "id": 2
+    },
+    {
+      "name": "The Teak A03",
+      "location": "Pasak",
+      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 mailto:info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
+      "image": "/images/A03.jpg",
+      "price": 35000,
+      "bedrooms": 3,
+      "guests": 6,
+      "rating": 4.7,
+      "pool": true,
+      "ownerId": "2",
+      "ownerName": "Admin",
+      "createdAt": "2026-11-30T10:17:59.765Z",
+      "id": 3
+    },
+    {
+      "name": "V16",
+      "location": "Layan Hills",
+      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 mailto:info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
+      "image": "/images/Layan.jpg",
+      "price": 50000,
+      "bedrooms": 8,
+      "guests": 16,
+      "rating": 4.9,
+      "pool": true,
+      "ownerId": "2",
+      "ownerName": "Admin",
+      "createdAt": "2026-11-30T10:22:20.815Z",
+      "id": 4
+    },
+    {
+      "name": "D03",
+      "location": "Bang Tao",
+      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 mailto:info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
+      "image": "/images/D03.jpg",
+      "price": 25000,
+      "bedrooms": 4,
+      "guests": 8,
+      "rating": 4.9,
+      "pool": true,
+      "ownerId": "2",
+      "ownerName": "Admin",
+      "createdAt": "2026-11-30T10:24:05.016Z",
+      "id": 5
+    },
+    {
+      "name": "V04",
+      "location": "Cherng Talay",
+      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 mailto:info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
+      "image": "/images/V04.jpg",
+      "price": 20000,
+      "bedrooms": 3,
+      "guests": 6,
+      "rating": 4.8,
+      "pool": true,
+      "ownerId": "2",
+      "ownerName": "Admin",
+      "createdAt": "2026-11-30T10:26:46.150Z",
+      "id": 6
+    }
+  ]
+}

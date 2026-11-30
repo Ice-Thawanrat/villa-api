@@ -33,7 +33,7 @@
       "id": 1,
       "name": "The Teak B08",
       "location": "Pasak",
-      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
+      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 Email: info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
       "image": "/images/Pasak1.jpg",
       "price": 30000,
       "bedrooms": 4,
@@ -47,7 +47,7 @@
     {
       "name": "The Zenithy V22",
       "location": "Pasak",
-      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 mailto:info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
+      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 Email: info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
       "image": "/images/V22.jpg",
       "price": 25000,
       "bedrooms": 3,
@@ -62,7 +62,7 @@
     {
       "name": "The Teak A03",
       "location": "Pasak",
-      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 mailto:info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
+      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 Email:info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
       "image": "/images/A03.jpg",
       "price": 35000,
       "bedrooms": 3,
@@ -77,7 +77,7 @@
     {
       "name": "V16",
       "location": "Layan Hills",
-      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 mailto:info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
+      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 Email:info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
       "image": "/images/Layan.jpg",
       "price": 50000,
       "bedrooms": 8,
@@ -92,7 +92,7 @@
     {
       "name": "D03",
       "location": "Bang Tao",
-      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 mailto:info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
+      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 Email:info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
       "image": "/images/D03.jpg",
       "price": 25000,
       "bedrooms": 4,
@@ -107,7 +107,7 @@
     {
       "name": "V04",
       "location": "Cherng Talay",
-      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 mailto:info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
+      "description": "Awesome Stays Phuket\n📱 +66 94 296 9363\n📱 +66 99 459 1964\n📧 Email:info.awesomestays@gmail.com\n📲 IG/FB: @awesomestayspropertyphuket",
       "image": "/images/V04.jpg",
       "price": 20000,
       "bedrooms": 3,
